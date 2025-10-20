@@ -1,0 +1,140 @@
+/* public/styles.css */
+
+:root {
+    --primary-color: #4F46E5; /* Indigo */
+    --secondary-color: #F3F4F6; /* Light Gray */
+    --text-color: #1F2937; /* Dark Gray */
+    --background-color: #FFFFFF;
+    --border-radius: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: var(--background-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Navigation Bar Styling --- */
+nav {
+    background-color: var(--primary-color);
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #6366F1; /* Lighter Indigo */
+}
+
+nav a.active {
+    background-color: #3730A3; /* Darker Indigo */
+}
+
+/* --- Content Styling --- */
+h1 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    margin-top: 20px;
+}
+
+/* Services Page Specific */
+.service-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.service-item {
+    background-color: var(--secondary-color);
+    padding: 15px;
+    border-radius: var(--border-radius);
+    border-left: 5px solid var(--primary-color);
+    font-weight: 600;
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* Contact Page Specific */
+.contact-form {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #6366F1;
+}
+
+/* Closed Page Specific */
+.closed-page {
+    background-color: #FEE2E2; /* Light Red */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.closed-page .container {
+    padding: 40px;
+    background: #FEF2F2; /* Even Lighter Red */
+    border: 2px solid #DC2626; /* Red border */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.closed-page h1 {
+    color: #DC2626; /* Red */
+    font-size: 2.5em;
+}
